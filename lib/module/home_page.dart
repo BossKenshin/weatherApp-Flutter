@@ -28,7 +28,7 @@ class _HomePageState extends State<HomePage> {
 
     getCurrentCity()
         .then((city) {
-          print('Current city: $city');
+        //  print('Current city: $city');
 
           setState(() {
             cityName = city; // <-- set here so loading screen can display it
