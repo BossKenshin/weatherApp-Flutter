@@ -4,7 +4,7 @@ LinearGradient getTemperatureGradient(double temperature) {
   if (temperature <= 0) {
     // Freezing
     return LinearGradient(
-      colors: [Colors.blue[900]!, const Color.fromARGB(255, 150, 199, 239)!],
+      colors: [Colors.blue[900]!, const Color.fromARGB(255, 150, 199, 239)],
       begin: Alignment.topCenter,
       end: Alignment.bottomCenter,
     );
